@@ -1,0 +1,137 @@
+' ═══════════════════════════════════════════════════════════════
+'  HRZN PlantUML Shared Style
+'  Location: .claude/skills/plantuml-style/style.iuml
+'  Import:   !include ../../.claude/skills/plantuml-style/style.iuml  (adjust depth)
+' ═══════════════════════════════════════════════════════════════
+
+!theme plain
+
+' ── Global ─────────────────────────────────────
+skinparam backgroundColor          #FEFEFE
+skinparam defaultFontName          "Segoe UI, Helvetica, Arial, sans-serif"
+skinparam defaultFontSize          12
+skinparam defaultFontColor         #2C3E50
+skinparam shadowing                true
+skinparam roundCorner              8
+skinparam wrapWidth                180
+
+' ── Rectangles (bounded contexts) ──────────────
+skinparam rectangle {
+  BackgroundColor      #F4F6FA
+  BorderColor          #8B95A8
+  FontColor            #2C3E50
+  BorderThickness      1.5
+  RoundCorner          10
+}
+
+' ── Components ─────────────────────────────────
+skinparam component {
+  BackgroundColor      #FFFFFF
+  BorderColor          #5B7FD6
+  FontColor            #2C3E50
+  BorderThickness      1.2
+  RoundCorner          6
+}
+
+' ── States ─────────────────────────────────────
+skinparam state {
+  BackgroundColor      #F4F6FA
+  BorderColor          #8B95A8
+  FontColor            #2C3E50
+  BorderThickness      1.5
+  RoundCorner          10
+  FontSize             12
+}
+
+' ── Participants (sequence) ────────────────────
+skinparam participant {
+  BackgroundColor      #F0F4FF
+  BorderColor          #5B7FD6
+  FontColor            #2C3E50
+  BorderThickness      1.5
+  RoundCorner          6
+  FontSize             12
+}
+
+' ── Sequence-specific ──────────────────────────
+skinparam sequence {
+  ArrowColor                #5B7FD6
+  ArrowFontColor            #4A5568
+  ArrowFontSize             10
+  ArrowThickness            1.5
+  LifeLineBorderColor       #8B95A8
+  LifeLineBackgroundColor   #F4F6FA
+  DividerBackgroundColor    #E8EAF6
+  DividerBorderColor        #5B7FD6
+  DividerFontColor          #2C3E50
+  DividerFontSize           12
+  GroupBackgroundColor       #F4F6FA
+  GroupBorderColor           #8B95A8
+  GroupHeaderFontColor       #2C3E50
+  BoxBackgroundColor         #FAFAFA
+  BoxBorderColor             #8B95A8
+}
+
+' ── Notes ──────────────────────────────────────
+skinparam note {
+  BackgroundColor      #FFF8E1
+  BorderColor          #F9A825
+  FontColor            #5D4037
+  FontSize             10
+  RoundCorner          4
+}
+
+' ── Arrows ─────────────────────────────────────
+skinparam arrow {
+  Color                #5B7FD6
+  FontColor            #4A5568
+  FontSize             10
+  Thickness            1.5
+}
+
+' ── Clouds (external systems) ──────────────────
+skinparam cloud {
+  BackgroundColor      #EEF2FF
+  BorderColor          #8B95A8
+  FontColor            #4A5568
+  BorderThickness      1
+}
+
+' ── Queues (message brokers) ───────────────────
+skinparam queue {
+  BackgroundColor      #FFF8E1
+  BorderColor          #F9A825
+  FontColor            #5D4037
+}
+
+' ── Actors ─────────────────────────────────────
+skinparam actor {
+  BackgroundColor      #E8F5E9
+  BorderColor          #43A047
+  FontColor            #2E7D32
+}
+
+' ── Entities ───────────────────────────────────
+skinparam entity {
+  BackgroundColor      #E3F2FD
+  BorderColor          #1976D2
+  FontColor            #1565C0
+}
+
+' ── Database ───────────────────────────────────
+skinparam database {
+  BackgroundColor      #F3E5F5
+  BorderColor          #7B1FA2
+  FontColor            #4A148C
+}
+
+' ── Activity ───────────────────────────────────
+skinparam activity {
+  BackgroundColor      #F4F6FA
+  BorderColor          #5B7FD6
+  FontColor            #2C3E50
+  FontSize             11
+  DiamondBackgroundColor #FFF8E1
+  DiamondBorderColor     #F9A825
+  DiamondFontColor       #5D4037
+}
