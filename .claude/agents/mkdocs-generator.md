@@ -37,11 +37,14 @@ You receive:
 ```
 ```
 
-3. Generate `mkdocs.yml` in `output_dir`:
+3. Generate `mkdocs.yml` in `output_dir/mkdocs/`:
 
 ```yaml
 site_name: <workspace_name> — Tribal Knowledge
 site_description: Auto-generated tribal knowledge documentation for <workspace_name> microservices
+
+docs_dir: ".."
+site_dir: "site"
 
 theme:
   name: material
@@ -101,11 +104,11 @@ To generate readable nav titles from filenames: replace hyphens with spaces, tit
 ## Guidelines
 
 - **Do NOT create a `docs/` subdirectory or copy markdown files** — all files live directly in `output_dir`
-- The `output_dir` is `.coeus/<name>/` by default. All context files, diagrams, and mkdocs.yml live in this folder
+- The `output_dir` is `.coeus/<name>/` by default. Context files and diagrams live in `output_dir`; `mkdocs.yml` lives in `output_dir/mkdocs/`
 - Build the `nav` dynamically from discovered `.md` files in `output_dir` — every `.md` must appear in `nav`
 - Exclude INDEX.md from the Services section (it is the Home page)
 - Sort service entries alphabetically
 - Do not modify the service context files themselves
 - Inline the `.puml` content into INDEX.md rather than referencing external files, so `plantuml_markdown` can render them
 - **CRITICAL — Inline PlantUML styles**: When embedding `.puml` content into INDEX.md, replace any `!include` directives that reference `style.iuml` with the actual skinparam content from that file. The `plantuml_markdown` extension resolves `!include` paths relative to the docs directory and cannot reach files outside it. The standalone `.puml` files can keep their `!include` directives (they are not rendered by MkDocs), but the fenced plantuml blocks inside `.md` files must have styles inlined.
-- The site should be servable with: `mkdocs serve -f {output_dir}/mkdocs.yml`
+- The site should be servable with: `mkdocs serve -f {output_dir}/mkdocs/mkdocs.yml`

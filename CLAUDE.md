@@ -81,13 +81,13 @@ All settings in `coeus.yaml` at workspace root. Key fields:
 - `.coeus/<name>/INDEX.md` — top-level summary with service map and onboarding guide
 - `.coeus/<name>/service-dependencies.puml` — component diagram of service topology
 - `.coeus/<name>/service-communication.puml` — sequence diagram of inter-service flows
-- `.coeus/<name>/mkdocs.yml` — MkDocs configuration for browsable site
+- `.coeus/<name>/mkdocs/mkdocs.yml` — MkDocs configuration for browsable site
 - `.coeus/<name>/last-run` — timestamp for incremental refresh
 
 ### Viewing Output
 
 ```bash
-mkdocs serve -f .coeus/<name>/mkdocs.yml
+mkdocs serve -f .coeus/<name>/mkdocs/mkdocs.yml
 ```
 
 ### PlantUML Diagrams

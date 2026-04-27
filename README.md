@@ -108,7 +108,8 @@ workspace/
 │   ├── gateway.md                <- tribal knowledge context
 │   ├── service-dependencies.puml <- component diagram
 │   ├── service-communication.puml <- sequence diagram
-│   ├── mkdocs.yml                <- MkDocs config
+│   ├── mkdocs/                   <- MkDocs config directory
+│   │   └── mkdocs.yml
 │   └── last-run                  <- timestamp for incremental refresh
 ├── auth-service/                 <- git repo
 ├── billing-service/              <- git repo
@@ -132,7 +133,7 @@ Additional output:
 - **Browsable site** — MkDocs site you can serve locally (requires [MkDocs setup](#mkdocs-setup-optional)):
 
 ```bash
-mkdocs serve -f .coeus/<name>/mkdocs.yml
+mkdocs serve -f .coeus/<name>/mkdocs/mkdocs.yml
 ```
 
 Open `http://127.0.0.1:8000` to browse the generated documentation.

@@ -88,9 +88,9 @@ All `.puml` diagrams must include the shared style from `.claude/skills/plantuml
 
 Spawn a **mkdocs-generator** agent:
 - Pass the output directory (`{output.dir}/{name}/`) and workspace name
-- The agent creates `mkdocs.yml` and inlines PlantUML diagrams into INDEX.md
+- The agent creates `mkdocs.yml` in the `mkdocs/` subdirectory and inlines PlantUML diagrams into INDEX.md
 
-The site can be served locally with `mkdocs serve -f {output.dir}/{name}/mkdocs.yml`.
+The site can be served locally with `mkdocs serve -f {output.dir}/{name}/mkdocs/mkdocs.yml`.
 
 ### 10. Report
 
@@ -100,5 +100,5 @@ Print a summary:
 - Quality scores (pass/fail per file)
 - Gaps found and filled
 - Diagrams generated
-- MkDocs site: `mkdocs serve -f {output.dir}/{name}/mkdocs.yml`
+- MkDocs site: `mkdocs serve -f {output.dir}/{name}/mkdocs/mkdocs.yml`
 - Location of output: `{output.dir}/{name}/`
